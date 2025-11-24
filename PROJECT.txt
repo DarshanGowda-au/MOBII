@@ -1,0 +1,34 @@
+PROJECT
+
+Supporting Backend Services
+-> 2 
+they are
+Mock event feed service
+Mock Authentication service
+
+
+401 to 403 after auth 
+
+404 it's there
+
+422 - x-correlator 
+
+429 is rater limiting
+
+
+FOR STARTING CSVPREVIEWWIZARD.
+
+to run the program
+run this from MOBII :
+npm run build
+
+Keep the backend running separately:
+
+cd backend
+.venv\Scripts\activate
+uvicorn main:app --reload --port 8000
+
+
+run these:
+.\.venv\Scripts\python.exe -m uvicorn Backend.main:app --reload --port 8000
+npm run dev
