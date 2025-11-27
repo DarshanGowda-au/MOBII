@@ -1,20 +1,3 @@
-PROJECT
-
-Supporting Backend Services
--> 2 
-they are
-Mock event feed service
-Mock Authentication service
-
-
-401 to 403 after auth 
-
-404 it's there
-
-422 - x-correlator 
-
-429 is rater limiting
-
 
 FOR STARTING CSVPREVIEWWIZARD.
 
@@ -32,3 +15,28 @@ uvicorn main:app --reload --port 8000
 run these:
 .\.venv\Scripts\python.exe -m uvicorn Backend.main:app --reload --port 8000
 npm run dev
+
+
+1. Prerequisites to install
+
+Git
+Python 3.10+
+Node.js + npm 
+PostgreSQL
+
+2. Install dependencies
+
+pip install -r requirements.txt
+
+3. create .env file if you dont see it on your projecy folder when you pull it from git:
+cp .env.example .env
+make sure it has
+(DATABASE_URL=postgresql+psycopg2://mobii_user:mobii_pass@localhost:5432/mobii_db
+API_PORT=8000
+CORS_ORIGINS=http://localhost:5173)
+
+4. if databse is not setting up :
+psql -U postgres
+CREATE DATABASE mobii_db;
+CREATE USER mobii_user WITH PASSWORD 'mobii_pass';
+GRANT ALL PRIVILEGES ON DATABASE mobii_db TO mobii_user;
